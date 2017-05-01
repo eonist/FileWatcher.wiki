@@ -28,3 +28,10 @@ VARIABLES
 - latency: How often the watcher updates. (This should be set according to use, if you need instant feedback then set it to 0, less frequent then maybe 3.0)
 - flags: The flags used to create the watcher
 - runLoopMode: The run loop mode for the watcher
+
+##func stop()
+	
+Stop listening for FSEvents
+
+NOTES
+- Stops the stream, ensuring the client’s callback will not be called again for this stream. After stopping the stream, it can be restarted seamlessly via FSEventStreamStart() without missing any events.
