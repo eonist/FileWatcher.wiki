@@ -22,4 +22,9 @@ Start listening for FSEvents
 
 NOTES
 - Starts receiving events and servicing them from the client’s runloop(s) using the callback supplied by the client when the stream was created. If a value was supplied for the sinceWhen parameter then “historical” events will be sent via your callback first, then a HistoryDone event, then “contemporary” events will be sent on an ongoing basis (as though you had supplied kFSEventStreamEventIdSinceNow for sinceWhen)
-- FSEvents now supports file-level granularity, use kFSEventStreamCreateFlagFileEvents flag when creating events stream to get informed about changes to particular files VARIABLE: latency: How often the watcher updates. (This should be set according to use, if you need instant feedback then set it to 0, less frequent then maybe 3.0) VARIABLE: flags: The flags used to create the watcher VARIABLE: runLoopMode: The run loop mode for the watcher
+- FSEvents now supports file-level granularity, use kFSEventStreamCreateFlagFileEvents flag when creating events stream to get informed about changes to particular files
+
+VARIABLES
+- latency: How often the watcher updates. (This should be set according to use, if you need instant feedback then set it to 0, less frequent then maybe 3.0)
+- flags: The flags used to create the watcher
+- runLoopMode: The run loop mode for the watcher
