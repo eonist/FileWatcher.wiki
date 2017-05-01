@@ -29,7 +29,7 @@ VARIABLES
 - flags: The flags used to create the watcher
 - runLoopMode: The run loop mode for the watcher
 
-##func stop()
+## func stop()
 	
 Stop listening for FSEvents
 
