@@ -13,7 +13,7 @@ filewatcher.start() // start monitoring
 
 ### Initial Dev notes by Eonist:
 
-http://stylekit.org/blog/2016/04/07/Live-edit/
+https://github.com/eonist/FileWatcher/wiki/LiveEdit
 
 ### Wants:
 
